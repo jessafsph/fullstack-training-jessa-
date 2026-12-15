@@ -1,0 +1,6 @@
+node_modules/
+coverage/
+.pgdata/
+.pgdata-test/
+.env
+*.log
